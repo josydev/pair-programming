@@ -1,0 +1,10 @@
+{
+  "name": "pair-programming",
+  "version": "0.1.0",
+  "description": "Pair programming mode: pick a pace (live radio, co-pilot, hands-on, replay) and follow Claude's insights in a side pane.",
+  "types": "./types/index.d.ts",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "josydev"
+  }
+}

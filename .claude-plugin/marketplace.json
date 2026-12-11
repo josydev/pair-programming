@@ -1,0 +1,13 @@
+{
+  "name": "pair-programming",
+  "description": "Pair programming mod for Claude Code: pick a pace and follow Claude's insights in a side pane.",
+  "owner": {
+    "name": "josydev"
+  },
+  "plugins": [
+    {
+      "name": "pair-programming",
+      "source": "./"
+    }
+  ]
+}
